@@ -371,11 +371,13 @@
 
   /* Footer */
   footer{ background:var(--ink-deep); color:var(--slate-light); padding:56px 32px 32px; }
-  .footer-grid{ display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:32px; margin-bottom:40px; }
+  .footer-grid{ display:grid; grid-template-columns:2fr 1fr 1fr; gap:32px; margin-bottom:40px; }
+  .footer-brand-name{ color:#fff; font-weight:700; font-size:1.3rem; letter-spacing:0.04em; line-height:1.2; }
+  .footer-brand-text p{ margin:4px 0 0; font-size:0.9rem; font-weight:400; color:var(--slate-light); }
   .footer-grid h4{ color:#fff; font-size:0.85rem; margin-bottom:16px; text-transform:uppercase; letter-spacing:0.05em; }
   .footer-grid a{ display:block; color:var(--slate-light); font-size:0.92rem; margin-bottom:10px; }
   .footer-bottom{ border-top:1px solid rgba(255,255,255,0.1); padding-top:24px; display:flex; justify-content:space-between; font-size:0.85rem; flex-wrap:wrap; gap:12px; }
-  @media (max-width:760px){ .footer-grid{ grid-template-columns:1fr 1fr; } }
+  @media (max-width:760px){ .footer-grid{ grid-template-columns:1fr 1fr; } .footer-grid > div:first-child{ grid-column:1 / -1; } }
 
   /* ===== Case studies carousel ===== */
   .cases{ background:var(--cloud); overflow:hidden; scroll-margin-top:90px; }
@@ -987,31 +989,27 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <div class="brand" style="margin-bottom:14px; color:#fff;"><span class="mark"></span></div>
-        <p style="max-width:280px; font-size:0.9rem; color:var(--slate-light);">Fractal recruiting &amp; consulting — matching companies and candidates who fit.</p>
+        <div class="brand" style="gap:16px; color:#fff;">
+          <span class="mark"></span>
+          <div class="footer-brand-text">
+            <div class="footer-brand-name">ST SPENCER</div>
+            <p>Contract and Fractional Recruiting Services</p>
+          </div>
+        </div>
       </div>
       <div>
         <h4>Company</h4>
         <a href="#">About</a>
-        <a href="#">Insights</a>
         <a href="#">Contact</a>
       </div>
       <div>
         <h4>Employers</h4>
-        <a href="#">Hire Talent</a>
         <a href="#services">Services</a>
         <a href="#">Case Studies</a>
-      </div>
-      <div>
-        <h4>Candidates</h4>
-        <a href="#">Find Your Fit</a>
-        <a href="#">Open Roles</a>
-        <a href="#">Resources</a>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 ST Spencer. All rights reserved.</span>
-      <span>Fractional recruiting &amp; executive search</span>
     </div>
   </div>
 </footer>
