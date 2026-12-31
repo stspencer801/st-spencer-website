@@ -269,8 +269,10 @@
   .process-points li::marker{ color:#6055F5; }
   /* Process arc */
   .process{ overflow:hidden; }
-  .process .section-head{ margin-bottom:0; }
-  .arc-wrap{ position:relative; width:100%; height:460px; margin-top:-44px; }
+  .process .section-head{ margin-bottom:0; max-width:780px; }
+  .process .section-head h2{ color:#6055F5; }
+  .process .section-head .process-plus{ margin:14px 0 0; font-size:1.15rem; line-height:1.5; color:var(--slate); font-weight:700; }
+  .arc-wrap{ position:relative; width:100%; height:460px; margin-top:calc(-44px - clamp(0px, (100vw - 1000px) * 0.18, 76px)); }
   .arc-svg{ position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
   .arc-end{ position:absolute; right:2.8%; top:6.52%; width:14px; height:14px; margin:-7px -7px 0 0; border-radius:50%; background:#fff; box-shadow:0 0 0 5px rgba(77,247,99,.25), 0 0 26px 8px rgba(77,247,99,.45); }
   .arc-step{ position:absolute; left:var(--x); top:var(--y); width:min(240px, 21vw); padding:14px 0 6px 18px; border-left:2px solid transparent; border-image:linear-gradient(to bottom, var(--c), rgba(0,0,0,0)) 1; min-height:118px; }
@@ -726,12 +728,12 @@
 <section class="section process">
   <div class="wrap">
     <div class="section-head">
-      <h2>A Proven Search Process</h2>
+      <h2>A Proven Search Process Based Upon -</h2>
       <ul class="process-points">
-        <li>Based upon 25+ years of experience</li>
-        <li>Hundreds of thousands of live data points</li>
-        <li>Infused with AI and Automation at every step</li>
+        <li>25+ years of experience</li>
+        <li>Hundreds of thousands of live recruiting data points</li>
       </ul>
+      <p class="process-plus">And now, enhanced and optimized with AI and Automation</p>
     </div>
   </div>
     <div class="arc-wrap">
