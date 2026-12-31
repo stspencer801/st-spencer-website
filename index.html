@@ -258,8 +258,11 @@
   @media (min-width:901px){
     #services .section-head{ max-width:none; }
     #services .section-head h2{ font-size:min(2.5rem, calc((100vw - 64px) / 25)); white-space:nowrap; }
-    #services .section-head p{ max-width:600px; }
+    #services .section-head p{ max-width:640px; }
   }
+  #services .section-head{ text-align:center; margin-left:auto; margin-right:auto; }
+  #services .section-head p{ margin-left:auto; margin-right:auto; }
+  #services .section-head .svc-choose{ display:block; margin-top:1.5em; font-weight:700; }
   .section-head p{ color:var(--slate); font-size:1.05rem; }
 
   /* Cards */
@@ -293,6 +296,14 @@
   .services-grid{ max-width:877px; margin:0 auto; gap:20px; }
   .services-grid .card{ padding:22px; border-radius:14px; }
   .services-grid .card .icon{ width:38px; height:38px; border-radius:10px; margin-bottom:12px; font-size:1.05rem; }
+  /* Services: line icons instead of colored squares */
+  #services .card .icon.svc-ico{ background:none; display:block; width:38px; height:38px; border-radius:0; font-size:0; line-height:0; margin-bottom:12px; }
+  #services .card .icon.svc-ico svg{ display:block; }
+  #services .card:nth-child(1) .icon.svc-ico{ color:#29C641; }
+  #services .card:nth-child(2) .icon.svc-ico{ color:#DF51F2; }
+  #services .card:nth-child(3) .icon.svc-ico{ color:#6055F5; }
+  #services .card:nth-child(4) .icon.svc-ico{ color:#003CFC; }
+  #services .card:nth-child(5) .icon.svc-ico{ color:#47B9F1; }
   .services-grid .card h3{ font-size:1.22rem; line-height:1.25; margin-bottom:8px; }
   .services-grid .card p{ font-size:0.85rem; line-height:1.45; }
   /* Services: 3 + 2 centered */
@@ -681,14 +692,14 @@
   <div class="wrap">
     <div class="section-head">
       <h2>Flexible talent solutions built for speed and scale</h2>
-      <p>Whether you need one critical hire, a recruiter on your team, or a hiring engine that runs without you, you work directly with Scott from the first call to the signed offer.</p>
+      <p>Whether you need one critical hire, a recruiter on your team, or a hiring engine that runs without you, you work directly with Scott from the first call to the signed offer. <span class="svc-choose">Choose the level of support your team needs.</span></p>
     </div>
     <div class="card-grid services-grid">
-      <div class="card"><div class="icon">◆</div><h3>Contract Recruiting</h3><p>Experienced recruiting capacity when you need it. I join your team as an embedded recruiter on a contract basis to handle sourcing, screening, and closing, so you can staff up quickly without a permanent hire.</p></div>
-      <div class="card"><div class="icon">◆</div><h3>Fractional Talent Leadership</h3><p>Senior talent leadership, embedded with your team part-time. I own your hiring strategy, build the process, and recruit alongside you, then scale up, scale down, or hand off to an internal team when you're ready.</p></div>
-      <div class="card"><div class="icon">◆</div><h3>Systems &amp; Recruiting Process Implementation</h3><p>Hiring infrastructure that works. I set up and optimize your RecOps stack using modern AI-driven tools: recruiting playbook, ATS, interview processes, scorecards, and reporting, so your team hires consistently with or without me.</p></div>
-      <div class="card"><div class="icon">◆</div><h3>Contained Search</h3><p>The focus of a retained search with a capped, predictable cost. A modest monthly fee covers the work, and a smaller success fee is due only when the search is complete.</p></div>
-      <div class="card"><div class="icon">◆</div><h3>Retained Search</h3><p>A dedicated, exclusive search for your most critical and hard-to-fill roles. Deep market mapping, direct outreach, and a vetted shortlist, with regular updates until the role is filled.</p></div>
+      <div class="card"><div class="icon svc-ico"><svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true" fill="currentColor"><rect x="3.5" y="1.5" width="17" height="21" rx="3.2"/><circle cx="12" cy="9.4" r="3.3" fill="#000" fill-opacity=".38"/><path d="M6.2 19.6c0-3.3 2.6-5.6 5.8-5.6s5.8 2.3 5.8 5.6z" fill="#000" fill-opacity=".38"/></svg></div><h3>On-Demand Contract Recruiting</h3><p>Experienced recruiting capacity when you need it. I join your team as an embedded recruiter on a contract basis to handle sourcing, screening, and closing, so you can staff up quickly without a permanent hire.</p></div>
+      <div class="card"><div class="icon svc-ico"><svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true" fill="currentColor"><path d="M6.2 21.5v-3.6C3.9 16.3 2.5 13.7 2.5 10.8 2.5 6 6.4 2.5 11.1 2.5c4.4 0 7.9 3.1 7.9 7.2l1.9 3c.3.5 0 1.1-.6 1.1H19v2.6c0 .9-.7 1.6-1.6 1.6H15v3.5z"/><path d="M11 5.9a3.5 3.5 0 0 0-1.9 6.4v.9c0 .4.3.7.7.7h2.4c.4 0 .7-.3.7-.7v-.9A3.5 3.5 0 0 0 11 5.9z" fill="#fff"/><rect x="9.9" y="14.5" width="2.2" height="1.1" rx=".5" fill="#fff"/></svg></div><h3>Fractional Talent Leadership</h3><p>Senior talent leadership, embedded with your team part-time. I own your hiring strategy, build the process, and recruit alongside you, then scale up, scale down, or hand off to an internal team when you're ready.</p></div>
+      <div class="card"><div class="icon svc-ico"><svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true" fill="currentColor"><path d="M10 3.5Q11 11 18.5 12.5Q11 14 10 21.5Q9 14 1.5 12.5Q9 11 10 3.5Z"/><path d="M19 1.8Q19.6 5 22.8 5.6Q19.6 6.2 19 9.4Q18.4 6.2 15.2 5.6Q18.4 5 19 1.8Z"/></svg></div><h3>AI Systems &amp; Recruiting Process Implementation</h3><p>Hiring infrastructure that works. I set up and optimize your RecOps stack using modern AI-driven tools: recruiting playbook, ATS, interview processes, scorecards, and reporting, so your team hires consistently with or without me.</p></div>
+      <div class="card"><div class="icon svc-ico"><svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.4 15.4L21 21"/><circle cx="10.5" cy="10.5" r="2" fill="currentColor"/></svg></div><h3>Contained Search</h3><p>The focus of a retained search with a capped, predictable cost. A modest monthly fee covers the work, and a smaller success fee is due only when the search is complete.</p></div>
+      <div class="card"><div class="icon svc-ico"><svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg></div><h3>Retained Search</h3><p>A dedicated, exclusive search for your most critical and hard-to-fill roles. Deep market mapping, direct outreach, and a vetted shortlist, with regular updates until the role is filled.</p></div>
     </div>
   </div>
 </section>
